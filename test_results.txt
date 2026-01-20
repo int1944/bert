@@ -1,0 +1,327 @@
+================================================================================
+BERT Classifier Test Results
+================================================================================
+
+Test file: test.csv
+Model directory: model
+Total samples: 98
+
+Overall Metrics:
+  Accuracy: 0.6327 (63.27%)
+  F1 Score (macro): 0.4005
+  F1 Score (weighted): 0.6392
+
+Classification Report:
+                    precision    recall  f1-score   support
+
+            INTENT     0.7143    0.8333    0.7692         6
+       FLIGHT_FROM     0.0000    0.0000    0.0000        12
+         FLIGHT_TO     1.0000    0.8571    0.9231         7
+       FLIGHT_DATE     0.7500    0.8571    0.8000        21
+     FLIGHT_RETURN     0.0000    0.0000    0.0000         0
+ FLIGHT_PASSENGERS     1.0000    0.1250    0.2222         8
+      FLIGHT_CLASS     0.0000    0.0000    0.0000         0
+       FLIGHT_TIME     0.0000    0.0000    0.0000         0
+    HOTEL_LOCATION     0.6000    0.9000    0.7200        10
+     HOTEL_CHECKIN     1.0000    0.6000    0.7500        25
+      HOTEL_NIGHTS     0.8571    1.0000    0.9231         6
+      HOTEL_GUESTS     0.4000    0.6667    0.5000         3
+        HOTEL_ROOM     0.0000    0.0000    0.0000         0
+HOLIDAY_START_DATE     0.0000    0.0000    0.0000         0
+
+          accuracy                         0.6327        98
+         macro avg     0.4515    0.4171    0.4005        98
+      weighted avg     0.7386    0.6327    0.6392        98
+
+Confusion Matrix:
+[[ 5  0  0  0  0  0  0  0  0  0  0  0  0  1]
+ [ 1  0  0  4  2  0  0  0  5  0  0  0  0  0]
+ [ 0  0  6  1  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0 18  0  0  1  2  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  1  6  1  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 1  0  0  0  0  0  0  0  9  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  1 15  1  3  5  0]
+ [ 0  0  0  0  0  0  0  0  0  0  6  0  0  0]
+ [ 0  0  0  0  1  0  0  0  0  0  0  2  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0]]
+
+Per-Class Metrics:
+
+INTENT:
+  Precision: 0.7143
+  Recall: 0.8333
+  F1-Score: 0.7692
+  Support: 6
+
+FLIGHT_FROM:
+  Precision: 0.0000
+  Recall: 0.0000
+  F1-Score: 0.0000
+  Support: 12
+
+FLIGHT_TO:
+  Precision: 1.0000
+  Recall: 0.8571
+  F1-Score: 0.9231
+  Support: 7
+
+FLIGHT_DATE:
+  Precision: 0.7500
+  Recall: 0.8571
+  F1-Score: 0.8000
+  Support: 21
+
+FLIGHT_RETURN:
+  Precision: 0.0000
+  Recall: 0.0000
+  F1-Score: 0.0000
+  Support: 0
+
+FLIGHT_PASSENGERS:
+  Precision: 1.0000
+  Recall: 0.1250
+  F1-Score: 0.2222
+  Support: 8
+
+FLIGHT_CLASS:
+  Precision: 0.0000
+  Recall: 0.0000
+  F1-Score: 0.0000
+  Support: 0
+
+FLIGHT_TIME:
+  Precision: 0.0000
+  Recall: 0.0000
+  F1-Score: 0.0000
+  Support: 0
+
+HOTEL_LOCATION:
+  Precision: 0.6000
+  Recall: 0.9000
+  F1-Score: 0.7200
+  Support: 10
+
+HOTEL_CHECKIN:
+  Precision: 1.0000
+  Recall: 0.6000
+  F1-Score: 0.7500
+  Support: 25
+
+HOTEL_NIGHTS:
+  Precision: 0.8571
+  Recall: 1.0000
+  F1-Score: 0.9231
+  Support: 6
+
+HOTEL_GUESTS:
+  Precision: 0.4000
+  Recall: 0.6667
+  F1-Score: 0.5000
+  Support: 3
+
+HOTEL_ROOM:
+  Precision: 0.0000
+  Recall: 0.0000
+  F1-Score: 0.0000
+  Support: 0
+
+HOLIDAY_START_DATE:
+  Precision: 0.0000
+  Recall: 0.0000
+  F1-Score: 0.0000
+  Support: 0
+
+
+================================================================================
+Sample Predictions (First 20)
+================================================================================
+
+✗ Query: Book a flight
+   True: FLIGHT_FROM
+   Pred: FLIGHT_DATE (confidence: 0.3021)
+
+✗ Query: I want to book a flight
+   True: FLIGHT_FROM
+   Pred: FLIGHT_DATE (confidence: 0.3549)
+
+✗ Query: Need a flight
+   True: FLIGHT_FROM
+   Pred: HOTEL_LOCATION (confidence: 0.7001)
+
+✗ Query: I need to book a flight
+   True: FLIGHT_FROM
+   Pred: HOTEL_LOCATION (confidence: 0.3072)
+
+✗ Query: Looking for a flight
+   True: FLIGHT_FROM
+   Pred: HOTEL_LOCATION (confidence: 0.7055)
+
+✗ Query: Book me a flight
+   True: FLIGHT_FROM
+   Pred: FLIGHT_DATE (confidence: 0.3604)
+
+✗ Query: I want a flight
+   True: FLIGHT_FROM
+   Pred: HOTEL_LOCATION (confidence: 0.7299)
+
+✗ Query: Find me a flight
+   True: FLIGHT_FROM
+   Pred: INTENT (confidence: 0.4958)
+
+✗ Query: Search for a flight
+   True: FLIGHT_FROM
+   Pred: FLIGHT_DATE (confidence: 0.4751)
+
+✗ Query: Get me a flight ticket
+   True: FLIGHT_FROM
+   Pred: HOTEL_LOCATION (confidence: 0.6033)
+
+✓ Query: I want to book a
+   True: INTENT
+   Pred: INTENT (confidence: 0.8926)
+
+✓ Query: Book a
+   True: INTENT
+   Pred: INTENT (confidence: 0.9127)
+
+✓ Query: I need to book
+   True: INTENT
+   Pred: INTENT (confidence: 0.9132)
+
+✓ Query: Looking for a
+   True: INTENT
+   Pred: INTENT (confidence: 0.8964)
+
+✓ Query: I want a
+   True: INTENT
+   Pred: INTENT (confidence: 0.9026)
+
+✓ Query: Book a flight from Mumbai
+   True: FLIGHT_TO
+   Pred: FLIGHT_TO (confidence: 0.9814)
+
+✓ Query: Flight from Delhi
+   True: FLIGHT_TO
+   Pred: FLIGHT_TO (confidence: 0.9997)
+
+✗ Query: I want to book a flight from Bangalore
+   True: FLIGHT_TO
+   Pred: FLIGHT_DATE (confidence: 0.9237)
+
+✓ Query: Need a flight from Chennai
+   True: FLIGHT_TO
+   Pred: FLIGHT_TO (confidence: 0.9419)
+
+✓ Query: Book flight from Kolkata
+   True: FLIGHT_TO
+   Pred: FLIGHT_TO (confidence: 0.7972)
+
+
+
+================================================================================
+All Predictions
+================================================================================
+
+                                                   query        true_label    predicted_label  confidence  correct
+                                           Book a flight       FLIGHT_FROM        FLIGHT_DATE    0.302087    False
+                                 I want to book a flight       FLIGHT_FROM        FLIGHT_DATE    0.354884    False
+                                           Need a flight       FLIGHT_FROM     HOTEL_LOCATION    0.700117    False
+                                 I need to book a flight       FLIGHT_FROM     HOTEL_LOCATION    0.307176    False
+                                    Looking for a flight       FLIGHT_FROM     HOTEL_LOCATION    0.705526    False
+                                        Book me a flight       FLIGHT_FROM        FLIGHT_DATE    0.360429    False
+                                         I want a flight       FLIGHT_FROM     HOTEL_LOCATION    0.729911    False
+                                        Find me a flight       FLIGHT_FROM             INTENT    0.495816    False
+                                     Search for a flight       FLIGHT_FROM        FLIGHT_DATE    0.475084    False
+                                  Get me a flight ticket       FLIGHT_FROM     HOTEL_LOCATION    0.603344    False
+                                        I want to book a            INTENT             INTENT    0.892580     True
+                                                  Book a            INTENT             INTENT    0.912717     True
+                                          I need to book            INTENT             INTENT    0.913194     True
+                                           Looking for a            INTENT             INTENT    0.896423     True
+                                                I want a            INTENT             INTENT    0.902560     True
+                               Book a flight from Mumbai         FLIGHT_TO          FLIGHT_TO    0.981429     True
+                                       Flight from Delhi         FLIGHT_TO          FLIGHT_TO    0.999736     True
+                  I want to book a flight from Bangalore         FLIGHT_TO        FLIGHT_DATE    0.923653    False
+                              Need a flight from Chennai         FLIGHT_TO          FLIGHT_TO    0.941859     True
+                                Book flight from Kolkata         FLIGHT_TO          FLIGHT_TO    0.797246     True
+                          From Hyderabad I need a flight         FLIGHT_TO          FLIGHT_TO    0.586655     True
+                                    I'm flying from Pune         FLIGHT_TO          FLIGHT_TO    0.991323     True
+                      Book a flight from Mumbai to Delhi       FLIGHT_DATE        FLIGHT_DATE    0.954594     True
+                        Flight from Bangalore to Chennai       FLIGHT_DATE       FLIGHT_CLASS    0.747087    False
+                      I want to fly from Delhi to Mumbai       FLIGHT_DATE        FLIGHT_DATE    0.980464     True
+                             Need a flight Mumbai to Goa       FLIGHT_DATE        FLIGHT_DATE    0.974960     True
+                 Book me a flight from Pune to Bangalore       FLIGHT_DATE        FLIGHT_DATE    0.979373     True
+                                  Delhi to Mumbai flight       FLIGHT_DATE        FLIGHT_DATE    0.994684     True
+                                      Bangalore to Delhi            INTENT HOLIDAY_START_DATE    0.537830    False
+             Book a flight from Mumbai to Delhi tomorrow FLIGHT_PASSENGERS      FLIGHT_RETURN    0.946211    False
+          Flight from Delhi to Bangalore on 15th January FLIGHT_PASSENGERS      FLIGHT_RETURN    0.999908    False
+          I want to fly from Chennai to Mumbai on Monday FLIGHT_PASSENGERS      FLIGHT_RETURN    0.998161    False
+         Need a flight from Kolkata to Delhi next Friday FLIGHT_PASSENGERS      FLIGHT_RETURN    0.998014    False
+              Book flight Mumbai to Goa on 20th December FLIGHT_PASSENGERS      FLIGHT_RETURN    0.999492    False
+                                Flight to Delhi tomorrow       FLIGHT_FROM      FLIGHT_RETURN    0.975718    False
+                                 Flight on 25th December       FLIGHT_FROM      FLIGHT_RETURN    0.999722    False
+     Book a flight from Mumbai to Delhi for 2 passengers       FLIGHT_DATE        FLIGHT_DATE    0.986968     True
+           Flight for 3 people from Bangalore to Chennai       FLIGHT_DATE        FLIGHT_DATE    0.871989     True
+                   I need 4 tickets from Delhi to Mumbai       FLIGHT_DATE        FLIGHT_DATE    0.965319     True
+            Book flight for family of 5 from Pune to Goa       FLIGHT_DATE        FLIGHT_DATE    0.951449     True
+          Flight from Mumbai to Delhi for me and my wife       FLIGHT_DATE        FLIGHT_DATE    0.764937     True
+       Book a business class flight from Mumbai to Delhi       FLIGHT_DATE        FLIGHT_DATE    0.740014     True
+                Economy flight from Bangalore to Chennai       FLIGHT_DATE        FLIGHT_TIME    0.775263    False
+         I want first class tickets from Delhi to Mumbai       FLIGHT_DATE        FLIGHT_DATE    0.928284     True
+          Premium economy flight from Chennai to Kolkata       FLIGHT_DATE        FLIGHT_TIME    0.688021    False
+              Book a morning flight from Mumbai to Delhi       FLIGHT_DATE        FLIGHT_DATE    0.998561     True
+                Evening flight from Bangalore to Chennai       FLIGHT_DATE        FLIGHT_DATE    0.999062     True
+         I need an afternoon flight from Delhi to Mumbai       FLIGHT_DATE        FLIGHT_DATE    0.998019     True
+                     Night flight from Pune to Bangalore       FLIGHT_DATE        FLIGHT_DATE    0.997579     True
+           Tomorrow I need a flight from Mumbai to Delhi FLIGHT_PASSENGERS  FLIGHT_PASSENGERS    0.563633     True
+For 2 passengers book a flight from Bangalore to Chennai       FLIGHT_DATE        FLIGHT_DATE    0.997448     True
+     Business class flight tomorrow from Delhi to Mumbai FLIGHT_PASSENGERS        FLIGHT_DATE    0.541920    False
+       I want to travel to Delhi from Mumbai next Monday FLIGHT_PASSENGERS      FLIGHT_RETURN    0.986891    False
+     Can you book me a return flight to Goa from Mumbai?       FLIGHT_DATE        FLIGHT_DATE    0.978116     True
+                                            Book a hotel    HOTEL_LOCATION     HOTEL_LOCATION    0.999942     True
+                                  I want to book a hotel    HOTEL_LOCATION     HOTEL_LOCATION    0.999921     True
+                                            Need a hotel    HOTEL_LOCATION     HOTEL_LOCATION    0.999941     True
+                                     Looking for a hotel    HOTEL_LOCATION     HOTEL_LOCATION    0.999942     True
+                                         Find me a hotel    HOTEL_LOCATION     HOTEL_LOCATION    0.999920     True
+                                    I need accommodation    HOTEL_LOCATION     HOTEL_LOCATION    0.988834     True
+                                          Book me a room    HOTEL_LOCATION     HOTEL_LOCATION    0.992483     True
+                                I want to stay somewhere    HOTEL_LOCATION             INTENT    0.673834    False
+                                    Need a place to stay    HOTEL_LOCATION     HOTEL_LOCATION    0.533939     True
+                                         Book hotel room    HOTEL_LOCATION     HOTEL_LOCATION    0.978528     True
+                                  Book a hotel in Mumbai     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999759     True
+                                          Hotel in Delhi     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999950     True
+                             I want a hotel in Bangalore     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999613     True
+                                     Need a hotel in Goa     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999775     True
+                           Looking for hotels in Chennai     HOTEL_CHECKIN      HOTEL_CHECKIN    0.990494     True
+                                 Find me a hotel in Pune     HOTEL_CHECKIN      HOTEL_CHECKIN    0.997592     True
+                                I want to stay in Mumbai     HOTEL_CHECKIN     HOTEL_LOCATION    0.704228    False
+                             Need accommodation in Delhi     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999924     True
+                     Book a hotel in Mumbai for tomorrow      HOTEL_NIGHTS       HOTEL_NIGHTS    0.992496     True
+                        Hotel in Delhi from 15th January      HOTEL_NIGHTS       HOTEL_NIGHTS    0.999227     True
+                   I want a hotel in Bangalore on Monday      HOTEL_NIGHTS       HOTEL_NIGHTS    0.998293     True
+        Need a hotel in Goa checking in on 20th December      HOTEL_NIGHTS       HOTEL_NIGHTS    0.987342     True
+                      Hotel in Chennai arriving tomorrow      HOTEL_NIGHTS       HOTEL_NIGHTS    0.999388     True
+                     Book a hotel in Mumbai for 3 nights     HOTEL_CHECKIN       HOTEL_GUESTS    0.999705    False
+                               Hotel in Delhi for 2 days     HOTEL_CHECKIN       HOTEL_GUESTS    0.999527    False
+                  I need a hotel in Bangalore for a week     HOTEL_CHECKIN       HOTEL_NIGHTS    0.867868    False
+                                Stay in Goa for 5 nights     HOTEL_CHECKIN       HOTEL_GUESTS    0.998669    False
+                     Book a hotel in Mumbai for 2 guests     HOTEL_CHECKIN         HOTEL_ROOM    0.998366    False
+                             Hotel in Delhi for 3 people     HOTEL_CHECKIN         HOTEL_ROOM    0.999705    False
+                 I need a room in Bangalore for 4 guests     HOTEL_CHECKIN         HOTEL_ROOM    0.993155    False
+                          Hotel for a family of 5 in Goa     HOTEL_CHECKIN         HOTEL_ROOM    0.996819    False
+                   Room for me and my partner in Chennai     HOTEL_CHECKIN         HOTEL_ROOM    0.726203    False
+                            Book a deluxe room in Mumbai     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999919     True
+                                          Suite in Delhi     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999947     True
+                       I want a double room in Bangalore     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999830     True
+                                  Single room in Chennai     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999951     True
+                           Book a 5-star hotel in Mumbai     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999747     True
+                                   3 star hotel in Delhi     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999948     True
+                      I need a budget hotel in Bangalore     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999821     True
+                                     Luxury hotel in Goa     HOTEL_CHECKIN      HOTEL_CHECKIN    0.999948     True
+          Tomorrow I need a hotel in Mumbai for 2 nights      HOTEL_GUESTS       HOTEL_GUESTS    0.977095     True
+        For 3 guests book a hotel in Delhi from 20th Jan      HOTEL_NIGHTS       HOTEL_NIGHTS    0.916085     True
+          I want to stay in Goa from tomorrow for a week      HOTEL_GUESTS      FLIGHT_RETURN    0.696309    False
+   5-star hotel in Mumbai for 2 nights starting tomorrow      HOTEL_GUESTS       HOTEL_GUESTS    0.983077     True

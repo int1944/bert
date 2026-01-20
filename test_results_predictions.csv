@@ -1,0 +1,99 @@
+query,true_label,predicted_label,confidence,correct
+Book a flight,FLIGHT_FROM,FLIGHT_DATE,0.30208686,False
+I want to book a flight,FLIGHT_FROM,FLIGHT_DATE,0.35488373,False
+Need a flight,FLIGHT_FROM,HOTEL_LOCATION,0.7001174,False
+I need to book a flight,FLIGHT_FROM,HOTEL_LOCATION,0.30717635,False
+Looking for a flight,FLIGHT_FROM,HOTEL_LOCATION,0.705526,False
+Book me a flight,FLIGHT_FROM,FLIGHT_DATE,0.36042866,False
+I want a flight,FLIGHT_FROM,HOTEL_LOCATION,0.7299107,False
+Find me a flight,FLIGHT_FROM,INTENT,0.49581614,False
+Search for a flight,FLIGHT_FROM,FLIGHT_DATE,0.4750836,False
+Get me a flight ticket,FLIGHT_FROM,HOTEL_LOCATION,0.60334355,False
+I want to book a,INTENT,INTENT,0.89258003,True
+Book a,INTENT,INTENT,0.91271716,True
+I need to book,INTENT,INTENT,0.91319406,True
+Looking for a,INTENT,INTENT,0.8964231,True
+I want a,INTENT,INTENT,0.90255994,True
+Book a flight from Mumbai,FLIGHT_TO,FLIGHT_TO,0.9814285,True
+Flight from Delhi,FLIGHT_TO,FLIGHT_TO,0.999736,True
+I want to book a flight from Bangalore,FLIGHT_TO,FLIGHT_DATE,0.9236526,False
+Need a flight from Chennai,FLIGHT_TO,FLIGHT_TO,0.94185925,True
+Book flight from Kolkata,FLIGHT_TO,FLIGHT_TO,0.7972462,True
+From Hyderabad I need a flight,FLIGHT_TO,FLIGHT_TO,0.5866546,True
+I'm flying from Pune,FLIGHT_TO,FLIGHT_TO,0.9913225,True
+Book a flight from Mumbai to Delhi,FLIGHT_DATE,FLIGHT_DATE,0.9545945,True
+Flight from Bangalore to Chennai,FLIGHT_DATE,FLIGHT_CLASS,0.74708664,False
+I want to fly from Delhi to Mumbai,FLIGHT_DATE,FLIGHT_DATE,0.98046434,True
+Need a flight Mumbai to Goa,FLIGHT_DATE,FLIGHT_DATE,0.97495997,True
+Book me a flight from Pune to Bangalore,FLIGHT_DATE,FLIGHT_DATE,0.97937316,True
+Delhi to Mumbai flight,FLIGHT_DATE,FLIGHT_DATE,0.99468356,True
+Bangalore to Delhi,INTENT,HOLIDAY_START_DATE,0.53782994,False
+Book a flight from Mumbai to Delhi tomorrow,FLIGHT_PASSENGERS,FLIGHT_RETURN,0.94621086,False
+Flight from Delhi to Bangalore on 15th January,FLIGHT_PASSENGERS,FLIGHT_RETURN,0.99990785,False
+I want to fly from Chennai to Mumbai on Monday,FLIGHT_PASSENGERS,FLIGHT_RETURN,0.99816114,False
+Need a flight from Kolkata to Delhi next Friday,FLIGHT_PASSENGERS,FLIGHT_RETURN,0.998014,False
+Book flight Mumbai to Goa on 20th December,FLIGHT_PASSENGERS,FLIGHT_RETURN,0.9994916,False
+Flight to Delhi tomorrow,FLIGHT_FROM,FLIGHT_RETURN,0.9757176,False
+Flight on 25th December,FLIGHT_FROM,FLIGHT_RETURN,0.99972194,False
+Book a flight from Mumbai to Delhi for 2 passengers,FLIGHT_DATE,FLIGHT_DATE,0.9869676,True
+Flight for 3 people from Bangalore to Chennai,FLIGHT_DATE,FLIGHT_DATE,0.87198913,True
+I need 4 tickets from Delhi to Mumbai,FLIGHT_DATE,FLIGHT_DATE,0.9653193,True
+Book flight for family of 5 from Pune to Goa,FLIGHT_DATE,FLIGHT_DATE,0.9514487,True
+Flight from Mumbai to Delhi for me and my wife,FLIGHT_DATE,FLIGHT_DATE,0.7649371,True
+Book a business class flight from Mumbai to Delhi,FLIGHT_DATE,FLIGHT_DATE,0.7400145,True
+Economy flight from Bangalore to Chennai,FLIGHT_DATE,FLIGHT_TIME,0.77526325,False
+I want first class tickets from Delhi to Mumbai,FLIGHT_DATE,FLIGHT_DATE,0.9282843,True
+Premium economy flight from Chennai to Kolkata,FLIGHT_DATE,FLIGHT_TIME,0.6880209,False
+Book a morning flight from Mumbai to Delhi,FLIGHT_DATE,FLIGHT_DATE,0.9985612,True
+Evening flight from Bangalore to Chennai,FLIGHT_DATE,FLIGHT_DATE,0.9990625,True
+I need an afternoon flight from Delhi to Mumbai,FLIGHT_DATE,FLIGHT_DATE,0.998019,True
+Night flight from Pune to Bangalore,FLIGHT_DATE,FLIGHT_DATE,0.99757916,True
+Tomorrow I need a flight from Mumbai to Delhi,FLIGHT_PASSENGERS,FLIGHT_PASSENGERS,0.5636328,True
+For 2 passengers book a flight from Bangalore to Chennai,FLIGHT_DATE,FLIGHT_DATE,0.9974477,True
+Business class flight tomorrow from Delhi to Mumbai,FLIGHT_PASSENGERS,FLIGHT_DATE,0.5419201,False
+I want to travel to Delhi from Mumbai next Monday,FLIGHT_PASSENGERS,FLIGHT_RETURN,0.9868911,False
+Can you book me a return flight to Goa from Mumbai?,FLIGHT_DATE,FLIGHT_DATE,0.978116,True
+Book a hotel,HOTEL_LOCATION,HOTEL_LOCATION,0.99994195,True
+I want to book a hotel,HOTEL_LOCATION,HOTEL_LOCATION,0.9999212,True
+Need a hotel,HOTEL_LOCATION,HOTEL_LOCATION,0.99994147,True
+Looking for a hotel,HOTEL_LOCATION,HOTEL_LOCATION,0.99994195,True
+Find me a hotel,HOTEL_LOCATION,HOTEL_LOCATION,0.99992037,True
+I need accommodation,HOTEL_LOCATION,HOTEL_LOCATION,0.98883367,True
+Book me a room,HOTEL_LOCATION,HOTEL_LOCATION,0.99248296,True
+I want to stay somewhere,HOTEL_LOCATION,INTENT,0.673834,False
+Need a place to stay,HOTEL_LOCATION,HOTEL_LOCATION,0.53393894,True
+Book hotel room,HOTEL_LOCATION,HOTEL_LOCATION,0.97852796,True
+Book a hotel in Mumbai,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9997594,True
+Hotel in Delhi,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9999503,True
+I want a hotel in Bangalore,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9996126,True
+Need a hotel in Goa,HOTEL_CHECKIN,HOTEL_CHECKIN,0.99977523,True
+Looking for hotels in Chennai,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9904941,True
+Find me a hotel in Pune,HOTEL_CHECKIN,HOTEL_CHECKIN,0.99759173,True
+I want to stay in Mumbai,HOTEL_CHECKIN,HOTEL_LOCATION,0.7042283,False
+Need accommodation in Delhi,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9999236,True
+Book a hotel in Mumbai for tomorrow,HOTEL_NIGHTS,HOTEL_NIGHTS,0.99249613,True
+Hotel in Delhi from 15th January,HOTEL_NIGHTS,HOTEL_NIGHTS,0.99922657,True
+I want a hotel in Bangalore on Monday,HOTEL_NIGHTS,HOTEL_NIGHTS,0.9982932,True
+Need a hotel in Goa checking in on 20th December,HOTEL_NIGHTS,HOTEL_NIGHTS,0.9873418,True
+Hotel in Chennai arriving tomorrow,HOTEL_NIGHTS,HOTEL_NIGHTS,0.9993876,True
+Book a hotel in Mumbai for 3 nights,HOTEL_CHECKIN,HOTEL_GUESTS,0.99970466,False
+Hotel in Delhi for 2 days,HOTEL_CHECKIN,HOTEL_GUESTS,0.999527,False
+I need a hotel in Bangalore for a week,HOTEL_CHECKIN,HOTEL_NIGHTS,0.8678684,False
+Stay in Goa for 5 nights,HOTEL_CHECKIN,HOTEL_GUESTS,0.99866915,False
+Book a hotel in Mumbai for 2 guests,HOTEL_CHECKIN,HOTEL_ROOM,0.9983662,False
+Hotel in Delhi for 3 people,HOTEL_CHECKIN,HOTEL_ROOM,0.9997054,False
+I need a room in Bangalore for 4 guests,HOTEL_CHECKIN,HOTEL_ROOM,0.9931553,False
+Hotel for a family of 5 in Goa,HOTEL_CHECKIN,HOTEL_ROOM,0.9968194,False
+Room for me and my partner in Chennai,HOTEL_CHECKIN,HOTEL_ROOM,0.7262028,False
+Book a deluxe room in Mumbai,HOTEL_CHECKIN,HOTEL_CHECKIN,0.99991894,True
+Suite in Delhi,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9999474,True
+I want a double room in Bangalore,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9998305,True
+Single room in Chennai,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9999505,True
+Book a 5-star hotel in Mumbai,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9997465,True
+3 star hotel in Delhi,HOTEL_CHECKIN,HOTEL_CHECKIN,0.999948,True
+I need a budget hotel in Bangalore,HOTEL_CHECKIN,HOTEL_CHECKIN,0.9998211,True
+Luxury hotel in Goa,HOTEL_CHECKIN,HOTEL_CHECKIN,0.99994767,True
+Tomorrow I need a hotel in Mumbai for 2 nights,HOTEL_GUESTS,HOTEL_GUESTS,0.97709477,True
+For 3 guests book a hotel in Delhi from 20th Jan,HOTEL_NIGHTS,HOTEL_NIGHTS,0.9160851,True
+I want to stay in Goa from tomorrow for a week,HOTEL_GUESTS,FLIGHT_RETURN,0.69630945,False
+5-star hotel in Mumbai for 2 nights starting tomorrow,HOTEL_GUESTS,HOTEL_GUESTS,0.9830768,True

@@ -1,0 +1,99 @@
+query,label
+Book a flight,FLIGHT_FROM
+I want to book a flight,FLIGHT_FROM
+Need a flight,FLIGHT_FROM
+I need to book a flight,FLIGHT_FROM
+Looking for a flight,FLIGHT_FROM
+Book me a flight,FLIGHT_FROM
+I want a flight,FLIGHT_FROM
+Find me a flight,FLIGHT_FROM
+Search for a flight,FLIGHT_FROM
+Get me a flight ticket,FLIGHT_FROM
+I want to book a,INTENT
+Book a,INTENT
+I need to book,INTENT
+Looking for a,INTENT
+I want a,INTENT
+Book a flight from Mumbai,FLIGHT_TO
+Flight from Delhi,FLIGHT_TO
+I want to book a flight from Bangalore,FLIGHT_TO
+Need a flight from Chennai,FLIGHT_TO
+Book flight from Kolkata,FLIGHT_TO
+From Hyderabad I need a flight,FLIGHT_TO
+I'm flying from Pune,FLIGHT_TO
+Book a flight from Mumbai to Delhi,FLIGHT_DATE
+Flight from Bangalore to Chennai,FLIGHT_DATE
+I want to fly from Delhi to Mumbai,FLIGHT_DATE
+Need a flight Mumbai to Goa,FLIGHT_DATE
+Book me a flight from Pune to Bangalore,FLIGHT_DATE
+Delhi to Mumbai flight,FLIGHT_DATE
+Bangalore to Delhi,INTENT
+Book a flight from Mumbai to Delhi tomorrow,FLIGHT_PASSENGERS
+Flight from Delhi to Bangalore on 15th January,FLIGHT_PASSENGERS
+I want to fly from Chennai to Mumbai on Monday,FLIGHT_PASSENGERS
+Need a flight from Kolkata to Delhi next Friday,FLIGHT_PASSENGERS
+Book flight Mumbai to Goa on 20th December,FLIGHT_PASSENGERS
+Flight to Delhi tomorrow,FLIGHT_FROM
+Flight on 25th December,FLIGHT_FROM
+Book a flight from Mumbai to Delhi for 2 passengers,FLIGHT_DATE
+Flight for 3 people from Bangalore to Chennai,FLIGHT_DATE
+I need 4 tickets from Delhi to Mumbai,FLIGHT_DATE
+Book flight for family of 5 from Pune to Goa,FLIGHT_DATE
+Flight from Mumbai to Delhi for me and my wife,FLIGHT_DATE
+Book a business class flight from Mumbai to Delhi,FLIGHT_DATE
+Economy flight from Bangalore to Chennai,FLIGHT_DATE
+I want first class tickets from Delhi to Mumbai,FLIGHT_DATE
+Premium economy flight from Chennai to Kolkata,FLIGHT_DATE
+Book a morning flight from Mumbai to Delhi,FLIGHT_DATE
+Evening flight from Bangalore to Chennai,FLIGHT_DATE
+I need an afternoon flight from Delhi to Mumbai,FLIGHT_DATE
+Night flight from Pune to Bangalore,FLIGHT_DATE
+Tomorrow I need a flight from Mumbai to Delhi,FLIGHT_PASSENGERS
+For 2 passengers book a flight from Bangalore to Chennai,FLIGHT_DATE
+Business class flight tomorrow from Delhi to Mumbai,FLIGHT_PASSENGERS
+I want to travel to Delhi from Mumbai next Monday,FLIGHT_PASSENGERS
+Can you book me a return flight to Goa from Mumbai?,FLIGHT_DATE
+Book a hotel,HOTEL_LOCATION
+I want to book a hotel,HOTEL_LOCATION
+Need a hotel,HOTEL_LOCATION
+Looking for a hotel,HOTEL_LOCATION
+Find me a hotel,HOTEL_LOCATION
+I need accommodation,HOTEL_LOCATION
+Book me a room,HOTEL_LOCATION
+I want to stay somewhere,HOTEL_LOCATION
+Need a place to stay,HOTEL_LOCATION
+Book hotel room,HOTEL_LOCATION
+Book a hotel in Mumbai,HOTEL_CHECKIN
+Hotel in Delhi,HOTEL_CHECKIN
+I want a hotel in Bangalore,HOTEL_CHECKIN
+Need a hotel in Goa,HOTEL_CHECKIN
+Looking for hotels in Chennai,HOTEL_CHECKIN
+Find me a hotel in Pune,HOTEL_CHECKIN
+I want to stay in Mumbai,HOTEL_CHECKIN
+Need accommodation in Delhi,HOTEL_CHECKIN
+Book a hotel in Mumbai for tomorrow,HOTEL_NIGHTS
+Hotel in Delhi from 15th January,HOTEL_NIGHTS
+I want a hotel in Bangalore on Monday,HOTEL_NIGHTS
+Need a hotel in Goa checking in on 20th December,HOTEL_NIGHTS
+Hotel in Chennai arriving tomorrow,HOTEL_NIGHTS
+Book a hotel in Mumbai for 3 nights,HOTEL_CHECKIN
+Hotel in Delhi for 2 days,HOTEL_CHECKIN
+I need a hotel in Bangalore for a week,HOTEL_CHECKIN
+Stay in Goa for 5 nights,HOTEL_CHECKIN
+Book a hotel in Mumbai for 2 guests,HOTEL_CHECKIN
+Hotel in Delhi for 3 people,HOTEL_CHECKIN
+I need a room in Bangalore for 4 guests,HOTEL_CHECKIN
+Hotel for a family of 5 in Goa,HOTEL_CHECKIN
+Room for me and my partner in Chennai,HOTEL_CHECKIN
+Book a deluxe room in Mumbai,HOTEL_CHECKIN
+Suite in Delhi,HOTEL_CHECKIN
+I want a double room in Bangalore,HOTEL_CHECKIN
+Single room in Chennai,HOTEL_CHECKIN
+Book a 5-star hotel in Mumbai,HOTEL_CHECKIN
+3 star hotel in Delhi,HOTEL_CHECKIN
+I need a budget hotel in Bangalore,HOTEL_CHECKIN
+Luxury hotel in Goa,HOTEL_CHECKIN
+Tomorrow I need a hotel in Mumbai for 2 nights,HOTEL_GUESTS
+For 3 guests book a hotel in Delhi from 20th Jan,HOTEL_NIGHTS
+I want to stay in Goa from tomorrow for a week,HOTEL_GUESTS
+5-star hotel in Mumbai for 2 nights starting tomorrow,HOTEL_GUESTS
